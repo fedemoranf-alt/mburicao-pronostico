@@ -1,0 +1,150 @@
+{
+  "version_formato": 1,
+  "aviso": "Producto experimental de investigación (tesis de maestría, FIUNA). No es una alerta oficial.",
+  "actualizado": "2026-12-05T13:16:06Z",
+  "ultimo_dato": "2026-12-05T10:10:00-03:00",
+  "ultima_lectura": "2026-12-05T10:15:00-03:00",
+  "estado": "ok",
+  "modelo": "v2",
+  "unidad": "m",
+  "umbral": {
+    "nombre": "p95",
+    "valor": 0.565,
+    "periodo": "2025",
+    "descripcion": "Nivel superado solo el 5 % del tiempo en los datos de 2025. Es una referencia estadística, no un umbral oficial de alerta."
+  },
+  "banda": {
+    "cobertura": 0.9,
+    "calibracion": "en_linea",
+    "nota": "El rango del 90 % contiene el nivel real 9 de cada 10 veces en promedio a lo largo del tiempo; no es una garantía para cada pronóstico individual (la banda se recalibra en línea, ADR-014)."
+  },
+  "observado": [
+    {
+      "hora": "2026-12-05T07:10:00-03:00",
+      "nivel": 0.508,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T07:20:00-03:00",
+      "nivel": 0.509,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T07:30:00-03:00",
+      "nivel": 0.51,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T07:40:00-03:00",
+      "nivel": 0.509,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T07:50:00-03:00",
+      "nivel": 0.509,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:00:00-03:00",
+      "nivel": 0.51,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:10:00-03:00",
+      "nivel": 0.51,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:20:00-03:00",
+      "nivel": 0.51,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:30:00-03:00",
+      "nivel": 0.512,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:40:00-03:00",
+      "nivel": 0.514,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T08:50:00-03:00",
+      "nivel": 0.514,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:00:00-03:00",
+      "nivel": 0.514,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:10:00-03:00",
+      "nivel": 0.516,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:20:00-03:00",
+      "nivel": 0.515,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:30:00-03:00",
+      "nivel": 0.518,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:40:00-03:00",
+      "nivel": 0.52,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T09:50:00-03:00",
+      "nivel": 0.521,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T10:00:00-03:00",
+      "nivel": 0.526,
+      "lluvia_min": 0
+    },
+    {
+      "hora": "2026-12-05T10:10:00-03:00",
+      "nivel": 0.528,
+      "lluvia_min": 0
+    }
+  ],
+  "pronostico": [
+    {
+      "hora": "2026-12-05T10:20:00-03:00",
+      "minutos": 10,
+      "nivel": 0.528,
+      "min_90": 0.523,
+      "max_90": 0.533,
+      "min_80": 0.524,
+      "max_80": 0.531,
+      "prob_umbral": 0.0174
+    },
+    {
+      "hora": "2026-12-05T10:30:00-03:00",
+      "minutos": 20,
+      "nivel": 0.526,
+      "min_90": 0.518,
+      "max_90": 0.534,
+      "min_80": 0.521,
+      "max_80": 0.532,
+      "prob_umbral": 0.0312
+    },
+    {
+      "hora": "2026-12-05T10:40:00-03:00",
+      "minutos": 30,
+      "nivel": 0.524,
+      "min_90": 0.514,
+      "max_90": 0.535,
+      "min_80": 0.516,
+      "max_80": 0.533,
+      "prob_umbral": 0.037
+    }
+  ]
+}
